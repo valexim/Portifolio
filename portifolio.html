@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio do Herói - Victor Alexim</title>
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <div class="brand">
+        <h1>Victor Alexim</h1>
+        <p>Desenvolvedor em Treinamento</p>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#sobre" class="nav-link">Sobre</a></li>
+          <li><a href="#projetos" class="nav-link">Projetos</a></li>
+          <li><a href="#contato" class="nav-link">Contato</a></li>
+          <li><a href="#painel-heroi" class="nav-link">Painel do Herói</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="sobre">
+      <h2>Sobre Mim</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Botafogo_de_Futebol_e_Regatas_logo.svg/250px-Botafogo_de_Futebol_e_Regatas_logo.svg.png" alt="Foto do herói" class="hero-avatar">
+      <p>Olá! Meu nome é Victor Alexim. Estou começando minha jornada no desenvolvimento web.</p>
+    </section>
+
+    <section id="projetos">
+      <h2>Meus Projetos</h2>
+      <div class="cards-container" id="projects-container">
+        <article class="card-projeto" data-project-id="1">
+          <h3>Meu Primeiro Site</h3>
+          <p class="project-description">Página criada no treinamento de HTML</p>
+          <a href="index.html" class="botao-projeto botao-primario">Ver Projeto</a>
+        </article>
+        <article class="card-projeto" data-project-id="2">
+          <h3>Projeto Exemplo 2</h3>
+          <p class="project-description">Descrição de outro projeto interessante</p>
+          <a href="#" class="botao-projeto botao-primario">Ver Projeto</a>
+        </article>
+        <article class="card-projeto" data-project-id="3">
+          <h3>Projeto Exemplo 3</h3>
+          <p class="project-description">Mais um projeto do portfólio</p>
+          <a href="#" class="botao-projeto botao-primario">Ver Projeto</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <form action="#" method="POST" id="contato-form" class="contato-form">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" class="form-input" required>
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" class="form-input" required>
+        
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" rows="4" class="form-textarea" required></textarea>
+        
+        <button type="submit" class="botao-submit botao-primario">Enviar</button>
+      </form>
+      <div id="form-message" class="form-message hidden"></div>
+    </section>
+
+    <section id="painel-heroi">
+      <h2>Painel do Herói</h2>
+      <p>Acompanhe sua evolução como desenvolvedor!</p>
+      <div class="hero-stats">
+        <ul>
+          <li>Nome: <span id="hero-nome" class="hero-stat-value">Carregando...</span></li>
+          <li>Classe: <span id="hero-classe" class="hero-stat-value">Carregando...</span></li>
+          <li>Nível: <span id="hero-nivel" class="hero-stat-value">0</span></li>
+          <li>XP: <span id="hero-xp" class="hero-stat-value">0</span></li>
+        </ul>
+        <div class="xp-bar-container">
+          <div class="xp-bar" id="xp-bar" style="width: 0%"></div>
+        </div>
+        <p class="xp-text">
+          <span id="current-xp">0</span> / <span id="max-xp">100</span> XP para o próximo nível
+        </p>
+        <button class="botao-xp botao-primario" id="botao-xp">Ganhar +10 XP</button>
+        
+        <div class="oracle-section">
+          <h3>🔮 Oráculo do Desenvolvedor</h3>
+          <p>Consulte o oráculo para receber uma frase inspiradora!</p>
+          <button class="botao-oracle botao-primario" id="botao-oracle">Consultar Oráculo</button>
+          <div id="oracle-result" class="oracle-result"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2024 Victor Alexim. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
